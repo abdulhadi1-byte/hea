@@ -1,0 +1,17 @@
+{
+  "name": "Hea Browser",
+  "short_name": "Hea",
+  "description": "Service-workerless proxy web browser built for Chromebooks without Linux.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
